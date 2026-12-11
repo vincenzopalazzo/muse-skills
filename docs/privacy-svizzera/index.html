@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Svizzera — skill per rimuovere e bloccare i propri dati</title>
+<meta name="description" content="Skill che chiede all'utente cosa vuole rimuovere o bloccare per più privacy in Svizzera: dati targa, elenco telefonico, lista Robinson, CRIF, ZEK, controllo abitanti e diritti LPD.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.55;
+         max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .4rem; }
+  h2 { font-size: 1.3rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.05rem; margin-bottom: .3rem; }
+  .lead { font-size: 1.08rem; opacity: .85; }
+  .card { border: 1px solid rgba(128,128,128,.35); border-radius: .6rem;
+          padding: .9rem 1.1rem; margin: .8rem 0; }
+  .card p { margin: .35rem 0; }
+  .base { font-size: .92rem; opacity: .8; }
+  .limiti { font-size: .95rem; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+  ol li, ul li { margin: .35rem 0; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Svizzera</h1>
+<p class="lead">Una skill per agenti AI che chiede all'utente cosa vuole
+rimuovere o bloccare per avere più privacy in Svizzera, presenta il menu
+delle opzioni e guida ogni pratica scelta passo passo.</p>
+
+<p>In Svizzera diversi registri e banche dati rendono nome, indirizzo e
+altri dati personali accessibili a terzi, spesso senza che la persona lo
+sappia. Per quasi ognuno esiste un blocco, un'opposizione o un diritto di
+autoinformazione gratuito. La skill non parte da una pratica a caso: chiede
+prima cosa infastidisce l'utente, poi lavora solo sulle voci scelte.</p>
+
+<h2>Il menu</h2>
+
+<div class="card">
+  <h3>1. Dati del detentore della targa</h3>
+  <p>Chiunque può risalire da una targa a nome e indirizzo del detentore.
+  Il blocco è gratuito e non va motivato; vale dal giorno dopo l'arrivo
+  della richiesta e copre tutte le targhe attuali e future.</p>
+  <p class="base">Base legale: art. 89g cpv. 5 LCStr; in Ticino anche
+  art. 25a LPDP.</p>
+  <p class="limiti">Limiti: autorità, assicurazioni, parti coinvolte in un
+  incidente e chi fa valere per scritto un interesse sufficiente continuano
+  ad accedere ai dati. Il blocco non cancella i dati già copiati da
+  terzi.</p>
+</div>
+
+<div class="card">
+  <h3>2. Elenco telefonico (local.ch)</h3>
+  <p>Controllo rapido: l'utente risulta in elenco? Se la voce esiste, un
+  asterisco accanto al nome blocca l'uso pubblicitario dei dati; in
+  alternativa si può chiedere la cancellazione della voce.</p>
+  <p class="limiti">Limiti: riguarda l'elenco telefonico; per la
+  pubblicità indirizzata in generale serve la lista Robinson.</p>
+</div>
+
+<div class="card">
+  <h3>3. Pubblicità indirizzata (lista Robinson)</h3>
+  <p>Stop alla pubblicità postale indirizzata delle aziende aderenti alla
+  SDV. Iscrizione gratuita online su
+  <a href="https://sdv-konsumenteninfo.ch/robinsonliste/">sdv-konsumenteninfo.ch</a>
+  o per posta; le iscrizioni via email non sono accettate. Esiste una lista
+  separata per la vendita porta a porta.</p>
+  <p class="limiti">Limiti: pienamente efficace in circa 2–3 mesi; non
+  copre volantini senza indirizzo né aziende non aderenti; dopo un
+  trasloco va rifatta.</p>
+</div>
+
+<div class="card">
+  <h3>4. Dati creditizi CRIF</h3>
+  <p>Autoinformazione gratuita una volta all'anno su cosa CRIF sa
+  dell'utente, con risposta entro 30 giorni. Lettera firmata a
+  <code>selbstauskunft.ch@crif.com</code> o per posta a Zurigo.</p>
+  <p class="base">Base legale: art. 25 LPD (diritto di accesso).</p>
+  <p class="limiti">Limiti: dice cosa risulta; rettifiche e cancellazioni
+  si chiedono poi a CRIF o a chi ha segnalato il dato.</p>
+</div>
+
+<div class="card">
+  <h3>5. Dati ZEK</h3>
+  <p>Autoinformazione gratuita su crediti al consumo e leasing registrati
+  alla Centrale per le informazioni di credito. Le richieste via email non
+  vengono elaborate: si usa il modulo online su
+  <a href="https://www.zek.ch">zek.ch</a> e l'estratto arriva per posta
+  entro quattro giorni lavorativi.</p>
+  <p class="base">Base legale: art. 25 LPD.</p>
+  <p class="limiti">Limiti: l'estratto arriva solo per posta ordinaria
+  all'indirizzo verificato.</p>
+</div>
+
+<div class="card">
+  <h3>6. Registro della popolazione (controllo abitanti)</h3>
+  <p>Il Comune può trasmettere dati anagrafici (nome, indirizzo, data di
+  nascita, professione, luogo di origine, date di arrivo e partenza) a chi
+  fa valere un interesse legittimo. La richiesta scritta al controllo
+  abitanti blocca la trasmissione a privati: gratuita, senza
+  motivazione.</p>
+  <p class="base">Base legale: art. 25a LPDP in Ticino; norme equivalenti
+  negli altri Cantoni.</p>
+  <p class="limiti">Limiti: non tocca la posta dell'utente, autorità,
+  tribunali, pretese legali né il registro di commercio, che resta
+  pubblico.</p>
+</div>
+
+<div class="card">
+  <h3>7. Diritti generali LPD</h3>
+  <p>Autoinformazione, opposizione e cancellazione verso qualsiasi
+  titolare del trattamento: aziende, broker di dati, mittenti di
+  pubblicità. Risposta di regola entro 30 giorni.</p>
+  <p class="base">Base legale: art. 25 LPD e diritti connessi.</p>
+  <p class="limiti">Limiti: ogni titolare va contattato singolarmente;
+  serve un registro delle richieste e delle scadenze.</p>
+</div>
+
+<h2>Come va il flusso di lavoro</h2>
+<ol>
+  <li>L'agente chiede cosa l'utente vuole rimuovere o bloccare e presenta
+  il menu. Nessuna pratica non scelta viene avviata.</li>
+  <li>Si confermano Cantone e Comune di residenza, da cui dipendono targa
+  e controllo abitanti.</li>
+  <li>Prima i controlli rapidi (per esempio la ricerca su local.ch), poi
+  le lettere pronte per la firma.</li>
+  <li>L'utente firma personalmente. L'agente non firma mai al posto suo e
+  non copia la sua firma da altri documenti.</li>
+  <li>Prima di ogni invio, indirizzo del destinatario, formulario corrente
+  e canale accettato vengono riverificati dal vivo sul sito ufficiale
+  dell'ente: un formulario ufficiale può contenere un indirizzo email
+  morto, è già successo.</li>
+  <li>Ogni email viene mostrata per intero (destinatario, oggetto, testo,
+  allegati) e inviata solo dopo l'approvazione esplicita dell'utente per
+  quel messaggio.</li>
+  <li>Le scadenze vengono registrate e monitorate: 30 giorni per le
+  autoinformazioni, circa quattro giorni lavorativi per l'estratto ZEK,
+  2–3 mesi per l'efficacia piena della lista Robinson. Rimbalzi e rifiuti
+  vengono riferiti subito, con il canale alternativo.</li>
+</ol>
+
+<h2>Regole di sicurezza</h2>
+<ul>
+  <li>Mai firmare per l'utente, mai copiare la sua firma.</li>
+  <li>Mai inviare senza approvazione esplicita sul messaggio esatto.</li>
+  <li>Mai allegare documenti d'identità alle email: link di condivisione
+  approvato dall'utente, oppure caricamento solo dove un formulario
+  ufficiale lo richiede. I link di condivisione si chiudono quando la
+  risposta è arrivata.</li>
+  <li>Nessun dato personale dell'utente viene scritto nella skill o in
+  repository.</li>
+  <li>I limiti di ogni blocco vengono detti sempre: nessuno cancella i
+  dati già copiati da terzi, e autorità e tribunali restano fuori dai
+  blocchi.</li>
+  <li>Procedure verificate nel dicembre 2026 e riverificate dal vivo prima
+  di ogni uso.</li>
+</ul>
+
+<footer>
+  <p>Skill: <a href="https://github.com/vincenzopalazzo/muse-skills/blob/main/skills/privacy-svizzera/SKILL.md">skills/privacy-svizzera/SKILL.md</a>
+  nel repository muse-skills. Pagina senza tracciamento e senza risorse
+  esterne.</p>
+</footer>
+
+</body>
+</html>
